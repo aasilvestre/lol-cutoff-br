@@ -1,47 +1,47 @@
 {
-  "timestamp_utc": "2026-12-15T22:11:47.779381+00:00",
-  "timestamp_brt": "2026-12-15T19:11:47.779381-03:00",
-  "date_brt": "2026-12-15",
+  "timestamp_utc": "2026-12-16T13:45:43.196232+00:00",
+  "timestamp_brt": "2026-12-16T10:45:43.196232-03:00",
+  "date_brt": "2026-12-16",
   "queues": {
     "solo": {
       "challenger": {
-        "cutoff_lp": 2082,
-        "top_lp": 3618,
+        "cutoff_lp": 2091,
+        "top_lp": 3585,
         "player_count": 200,
         "target_size": 200
       },
       "grandmaster": {
-        "cutoff_lp": 1427,
-        "top_lp": 2078,
+        "cutoff_lp": 1425,
+        "top_lp": 2089,
         "player_count": 500,
         "target_size": 500
       },
       "master": {
-        "cutoff_lp": 15,
-        "top_lp": 1534,
+        "cutoff_lp": 14,
+        "top_lp": 1539,
         "player_count": 10000
       },
       "total_apex_players": 10700
     },
     "flex": {
       "challenger": {
-        "cutoff_lp": 1213,
+        "cutoff_lp": 1210,
         "top_lp": 3092,
         "player_count": 200,
         "target_size": 200
       },
       "grandmaster": {
-        "cutoff_lp": 525,
+        "cutoff_lp": 526,
         "top_lp": 1207,
         "player_count": 500,
         "target_size": 500
       },
       "master": {
         "cutoff_lp": 0,
-        "top_lp": 591,
-        "player_count": 3552
+        "top_lp": 649,
+        "player_count": 3522
       },
-      "total_apex_players": 4252
+      "total_apex_players": 4222
     }
   }
 }
